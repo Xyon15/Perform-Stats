@@ -53,6 +53,12 @@ pip install PySide6
 3. L'interface affiche les métriques système en temps réel avec une mise à jour chaque seconde
 
 ## Désinstallation
+### Option 1 : Désinstallateur
+```
+C:\Hardware_Monitor\unins000.exe
+```
+
+### Option 2 : Désinstallation manuelle
 ```powershell
 .\desinstaller_service.ps1
 ```
